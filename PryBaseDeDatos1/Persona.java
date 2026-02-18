@@ -23,8 +23,24 @@ public class Persona {
         this.correo = correo;
     }
 
+    // para guardar en el archivo
     public String toArchivo() {
         return codigo+";"+apellido+";"+nombre+";"+sexo+";"
                 +edad+";"+ciudad+";"+telefono+";"+correo;
+    }
+
+    // impresion sencilla
+    public void mostrar() {
+
+        System.out.println(
+                codigo + " | " +
+                apellido + " | " +
+                nombre + " | " +
+                sexo + " | " +
+                edad + " | " +
+                ciudad + " | " +
+                telefono + " | " +
+                correo
+        );
     }
 }

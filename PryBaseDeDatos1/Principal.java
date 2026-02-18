@@ -11,12 +11,13 @@ public class Principal {
 
         do{
 
-            System.out.println("\n1.Listar");
-            System.out.println("2.Agregar");
-            System.out.println("3.Buscar");
-            System.out.println("4.Eliminar");
-            System.out.println("5.Modificar");
-            System.out.println("6.Salir");
+            System.out.println("\n--- MENU ---");
+            System.out.println("1. Listar");
+            System.out.println("2. Agregar");
+            System.out.println("3. Buscar");
+            System.out.println("4. Eliminar");
+            System.out.println("5. Modificar");
+            System.out.println("6. Salir");
 
             op = sc.nextInt();
 
@@ -49,8 +50,7 @@ public class Principal {
                 System.out.print("Correo: ");
                 String co = sc.next();
 
-                Persona p =
-                        new Persona(c,a,n,s,e,ci,t,co);
+                Persona p = new Persona(c,a,n,s,e,ci,t,co);
 
                 ap.agregar(p);
             }
